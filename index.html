@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Styles | Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation with Tooltips (Activity 3) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Alex Styles</a>
+            <ul class="nav-menu">
+                <li>
+                    <a href="#about" class="nav-link tooltip-trigger">
+                        About
+                        <span class="tooltip">Learn about me</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#portfolio" class="nav-link tooltip-trigger">
+                        Portfolio
+                        <span class="tooltip">View my work</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact" class="nav-link tooltip-trigger">
+                        Contact
+                        <span class="tooltip">Get in touch</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Creative Design Solutions</h1>
+            <p class="hero-subtitle">Transforming ideas into visual experiences</p>
+            <a href="#portfolio" class="cta-button">View My Work</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead-text">Hi, I'm Alex Styles, a graphic designer with a passion for creating meaningful visual experiences that connect brands with their audiences.</p>
+                    <p>With over 5 years of experience in the design industry, I specialize in brand identity, digital design, and user-centered creative solutions. My approach combines strategic thinking with aesthetic innovation to deliver designs that not only look beautiful but also achieve business goals.</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Brand Identity</h3>
+                        <p>Creating cohesive visual systems that tell your story</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">💻</div>
+                        <h3>Digital Design</h3>
+                        <p>Crafting engaging experiences for web and mobile</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">✨</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Designing intuitive interfaces that delight users</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">📐</div>
+                        <h3>Print Design</h3>
+                        <p>Bringing ideas to life in tangible formats</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Animations (Activity 1 & 3) -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-description">A selection of recent projects showcasing my design approach</p>
+            
+            <!-- Portfolio Grid (Responsive - Activity 2) -->
+            <div class="portfolio-grid">
+                <article class="project-card" data-index="0">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span class="placeholder-text">Brand Identity</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="0">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Elevate Coffee Co.</h3>
+                        <p class="project-category">Brand Identity</p>
+                        <p class="project-description">Complete brand redesign for an artisan coffee company, including logo, packaging, and marketing materials.</p>
+                        <button class="view-project-btn" data-project="0">View Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-index="1">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span class="placeholder-text">Web Design</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="1">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">TechFlow Platform</h3>
+                        <p class="project-category">UI/UX Design</p>
+                        <p class="project-description">Modern dashboard design for a SaaS productivity platform with focus on user experience.</p>
+                        <button class="view-project-btn" data-project="1">View Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-index="2">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span class="placeholder-text">Mobile App</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="2">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Wellness Tracker</h3>
+                        <p class="project-category">Mobile App Design</p>
+                        <p class="project-description">Health and wellness mobile app with intuitive navigation and engaging visual design.</p>
+                        <button class="view-project-btn" data-project="2">View Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-index="3">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span class="placeholder-text">Editorial</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="3">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Urban Magazine</h3>
+                        <p class="project-category">Editorial Design</p>
+                        <p class="project-description">Layout design for a lifestyle magazine focusing on typography and visual hierarchy.</p>
+                        <button class="view-project-btn" data-project="3">View Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-index="4">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                            <span class="placeholder-text">Packaging</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="4">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Luna Skincare</h3>
+                        <p class="project-category">Packaging Design</p>
+                        <p class="project-description">Elegant packaging design for a luxury skincare brand with sustainable materials.</p>
+                        <button class="view-project-btn" data-project="4">View Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-index="5">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span class="placeholder-text">Illustration</span>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="quick-view-btn" data-project="5">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Stories Collection</h3>
+                        <p class="project-category">Illustration</p>
+                        <p class="project-description">Custom illustration series for children's book with vibrant colors and whimsical characters.</p>
+                        <button class="view-project-btn" data-project="5">View Details</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Responsive - Activity 2) -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-description">Let's collaborate on your next project</p>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M19 1L1 9L9 11L11 19L19 1Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Let's Work Together</h3>
+                        <p>I'm always excited to take on new projects and collaborate with passionate people. Whether you're looking to build a brand from scratch or refresh your existing identity, I'd love to hear from you.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>What to Expect</h3>
+                        <ul class="expectations-list">
+                            <li>✓ Response within 24 hours</li>
+                            <li>✓ Free initial consultation</li>
+                            <li>✓ Collaborative design process</li>
+                            <li>✓ Unlimited revisions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Alex Styles. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Behance">Behance</a>
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal (Activity 3) -->
+    <div class="modal" id="projectModal">    
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle">Project Title</h2>
+                <div class="modal-image-container">
+                    <div class="modal-image" id="modalImage"></div>
+                </div>
+                <div class="modal-details">
+                    <div class="detail-section">
+                        <h3>Project Overview</h3>
+                        <p id="modalDescription">Detailed project description.</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3>Key Features</h3>
+                        <ul id="modalFeatures"></ul>
+                    </div>
+                    <div class="detail-section">
+                        <h3>Technologies & Tools</h3>
+                        <div class="tech-tags" id="modalTech"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
